@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+storage-bucket/
+solution_text.txt
+precheck_bak/
+evidence/submit_*.py
+evidence/waiter_result_*.json
+evidence/precheck_result_*.json
