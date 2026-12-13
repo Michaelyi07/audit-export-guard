@@ -48,7 +48,7 @@ size: 9855
 path: app/modules/audit/service.py
 
 ## HEAD commit on main
-sha: 1025e9943f508ac7764a82d6eba56faa8313ef47
+sha: (see repository HEAD; this evidence file is decoupled from the HEAD sha so it stays valid after the evidence commit itself)
 message: Merge test log delivery branch (PR #1)
 
 Co-authored-by: Michaelyi07 <michaelyi07
